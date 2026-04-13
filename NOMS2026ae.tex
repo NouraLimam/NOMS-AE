@@ -1,0 +1,198 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage{longtable}
+\usepackage{hyperref}
+\usepackage{amssymb}
+\title{\textbf{NOMS 2026 Artifact Description Form}}
+\date{}
+\begin{document}
+\maketitle
+\section{Artifact Overview}
+\begin{itemize}[leftmargin=*]
+\item \textbf{Artifact Title:}
+% Use a clear, descriptive name (often repository name or system name)
+\item \textbf{Associated NOMS Paper:}
+% Full title as submitted to the conference
+\item \textbf{Authors:}
+% Include paper authors
+\item \textbf{Contact Email:}
+% Provide a responsive contact (ideally a mailing list or shared inbox or artifact maintainer)
+\item \textbf{Badges Applied For:}
+\begin{itemize}
+\item[$\square$] Artifact Available % Artifact is publicly accessible and archived
+% Select this if the artifacts associated with the paper have been placed on a publicly accessible archival repository. A DOI or link to this repository, along with a unique identifier for the artifact, is provided.
+\item[$\square$] Artifact Evaluated % Artifact executes and produces expected outputs
+% Select this if the artifacts associated with the paper are of a quality that significantly exceeds minimal functionality. That is, they have all the qualities of the Artifacts Available level, but, in addition, they are very carefully documented and well-structured to the extent that reuse and repurposing are facilitated. 
+\item[$\square$] Results Reproduced % Artifact is well-structured and reusable
+% Select this if you want the main results of the paper to be certified reproducible by the AE committee, using (in part) the provided artifacts.
+\end{itemize}
+\end{itemize}
+\section{Artifact Description}
+\subsection{Artifact Components}
+% Check all that apply by changing "$\square$" into"$\checkmark$"; 
+\begin{itemize}[leftmargin=*]
+\item[$\square$] Source code
+\item[$\square$] Scripts / pipelines
+\item[$\square$] Datasets
+\item[$\square$] Trained models
+\item[$\square$] Configuration files
+\item[$\square$] Documentation
+\item[$\square$] Simulation / emulation environment
+\item[$\square$] Hardware / system design
+% Check all that apply by changing "$\square$" into"$\checkmark$"; Artifact Evaluation committee will use this to understand scope. 
+\end{itemize}
+\subsection{Purpose of the Artifact}
+\begin{itemize}[leftmargin=*]
+\item[$\square$] Reproduce results in the paper
+\item[$\square$] Enable extension / new experiments
+\item[$\square$] Provide benchmark / dataset
+\item[$\square$] Demonstrate system prototype
+% Check all that apply by changing "$\square$" into"$\checkmark$";  Artifact Evaluation committee will use this to understand scope
+\end{itemize}
+\section{System Requirements}
+\subsection{Hardware}
+\begin{itemize}[leftmargin=*]
+\item CPU:
+\item RAM:
+\item Storage:
+\item GPU (if required):
+\item Specialized hardware:
+% Be explicit (e.g., programmable switch, SDR, cluster nodes)
+\end{itemize}
+
+\subsection{Software}
+\begin{itemize}[leftmargin=*]
+\item Operating system:
+\item Dependencies:
+% List critical versions (e.g., Python 3.10, specific libraries)
+
+\item Virtualization:
+\begin{itemize}
+\item[$\square$] Docker
+\item[$\square$] Virtual machine
+\item[$\square$] None
+\end{itemize}
+% Containers significantly improve reproducibility
+\end{itemize}
+
+\subsection{Infrastructure}
+\begin{itemize}[leftmargin=*]
+\item[$\square$] Runs offline
+\item[$\square$] Requires Internet
+\item[$\square$] Other: 
+% Clearly state if reviewers need special infrastructure
+\end{itemize}
+
+\section{Dataset}
+
+\begin{itemize}[leftmargin=*]
+\item Dataset type:
+% Explain whether it is synthetic, real-world or hybrid and how it was collected
+
+\item Size:
+% Provide approximate size (e.g., 5GB)
+
+\item Format:
+% E.g., CSV, PCAP, JSON, binary logs
+
+\item Licensing / privacy constraints:
+% Clearly state if data cannot be shared and provide alternatives
+\end{itemize}
+
+\section{Artifact Availability (Badge: Artifact Available)}
+\begin{itemize}
+\item Public access:
+\begin{itemize}
+% Check all that apply by changing "$\square$" into "$\checkmark$"; 
+\item[$\square$] Publicly accessible repository % Must be accessible without special permissions
+\item[$\square$] Permanently archived (DOI) % Strongly recommended
+\end{itemize}
+\item Repository URL (also appears in the paper):
+% Provide direct link (GitHub/GitLab/etc.)
+\item License:
+% Use a standard license (MIT, Apache 2.0, GPL). Avoid "all rights reserved."
+\item Access restrictions (if any):
+% Explain clearly if credentials, hardware, or agreements are required
+\end{itemize}
+\section{Artifact Evaluation (Badge: Artifact Evaluated)}
+\subsection{Installation/Setup}
+\begin{itemize}[leftmargin=*]
+\item[$\square$] Fully automated  
+\item[$\square$] Semi-automated 
+\item[$\square$] Manual
+% Strongly recommended: Fully automated is preferred. Docker or script improves chances of success.
+\item Estimated setup time:
+% Provide a realistic estimate (e.g., 15 min, 2 hours). Reviewers rely on this
+\item Setup steps:
+% Keep steps minimal and precise; prefer copy-paste commands
+\end{itemize}
+
+\subsection{Execution}
+\begin{itemize}[leftmargin=*]
+\item[$\square$] Fully automated  
+\item[$\square$] Semi-automated 
+\item[$\square$] Manual
+% Strongly recommended: Fully automated is preferred. Script improves chances of success.
+\item Estimated execution time:
+% Provide realistic estimate (e.g., 15 min, 2 hours). Reviewers rely on this
+\item Execution steps:
+% Keep steps minimal and precise; prefer copy-paste commands
+\end{itemize}
+
+\subsection{Expected Behavior}
+\begin{itemize}[leftmargin=*]
+\item Description of expected outputs:
+% Specify files, logs, plots, or metrics generated
+
+\item Verification method:
+% Clearly explain how reviewers confirm success, e.g. output comparison, metric validation, visual inspection
+\end{itemize}
+
+\section{Results Reproduction (Badge: Results Reproduced)}
+
+\subsection{Claims Supported}
+
+\begin{longtable}{|p{1cm}|p{3cm}|p{6cm}|p{3cm}|}
+\hline
+\textbf{ID} & \textbf{Paper Ref.} & \textbf{Claim / Result} & \textbf{Level} \\
+\hline
+C1 &  &  & Exact / Statistical / Functional \\
+\hline
+C2 &  &  & Exact / Statistical / Functional \\
+\hline
+\end{longtable}
+
+% Map each claim to a figure/table in the paper.
+% Be precise: "Fig. 5 latency vs load curve" is better than "performance results."
+
+\subsection{Reproduction Instructions}
+
+\begin{itemize}[leftmargin=*]
+\item Steps to reproduce key results:
+\begin{enumerate}
+\item 
+\item 
+\item 
+\end{enumerate}
+% Ideally 1--3 commands per claim; avoid long manual procedures
+
+\item Expected runtime:
+% Provide per-experiment runtime (e.g., 10 min per run, 2 hours total)
+\end{itemize}
+
+\subsection{Reproducibility Details}
+
+\begin{itemize}[leftmargin=*]
+\item Determinism:
+\begin{itemize}
+\item[$\square$] Deterministic
+\item[$\square$] Non-deterministic (describe variability)
+\end{itemize}
+% If randomness involved, specify seeds/expected variance
+
+\item Tolerance / acceptable variance:
+% E.g., "±5\% throughput variation" or "same trend shape."
+\end{itemize}
+
+\end{document}
